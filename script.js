@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-const money = n => '₹' + Math.round(n).toLocaleString('en-IN');
+const money = n => 'Rs ' + Math.round(n).toLocaleString('en-IN');
 
 // id: [emoji, name, price, description, cross-sell id, on flash sale]
 const P = {
@@ -172,7 +172,7 @@ const sales = [['Mendling',12],['Competitor A',40],['Competitor B',28],['All oth
 $('shareInputs').innerHTML = sales.map(([n, v], i) => `<label class="line">${n} sales<input type="number" min="0" value="${v}" data-i="${i}"></label>`).join('');
 function renderChart() {
   const total = sales.reduce((s, x) => s + x[1], 0);
-  $('chart').innerHTML = total ? sales.map(([n, v], i) => `<p>${n}: <b>${(v / total * 100).toFixed(1)}%</b></p><div class="bar ${i ? '' : 'us'}" style="width:${v / total * 100}%"></div>`).join('') + `<p>Total market: ₹${total} lakh</p>` : '<p>Enter at least one sales figure above zero.</p>';
+  $('chart').innerHTML = total ? sales.map(([n, v], i) => `<p>${n}: <b>${(v / total * 100).toFixed(1)}%</b></p><div class="bar ${i ? '' : 'us'}" style="width:${v / total * 100}%"></div>`).join('') + `<p>Total market: Rs ${total} lakh</p>` : '<p>Enter at least one sales figure above zero.</p>';
 }
 $('shareInputs').oninput = e => { sales[e.target.dataset.i][1] = Math.max(0, +e.target.value || 0); renderChart(); };
 
