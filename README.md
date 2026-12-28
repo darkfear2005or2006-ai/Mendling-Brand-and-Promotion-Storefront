@@ -29,14 +29,14 @@ Mendling is an original brand selling affordable repair kits, so that everyday t
 ## Products
 | Product | Price |
 |---|---|
-| Sneaker Revival Kit | ₹349 |
-| Sneaker Revival Pro | ₹549 |
-| Denim Patch Kit | ₹299 |
-| Hostel Sewing Tin | ₹199 |
-| Cable Rescue Sleeves | ₹149 |
-| Gadget Cleaning Pen | ₹249 |
-| Rain Kit | ₹399 |
-| Spare Lace Trio | ₹129 |
+| Sneaker Revival Kit | Rs349 |
+| Sneaker Revival Pro | Rs549 |
+| Denim Patch Kit | Rs299 |
+| Hostel Sewing Tin | Rs199 |
+| Cable Rescue Sleeves | Rs149 |
+| Gadget Cleaning Pen | Rs249 |
+| Rain Kit | Rs399 |
+| Spare Lace Trio | Rs129 |
 
 ## Features
 
