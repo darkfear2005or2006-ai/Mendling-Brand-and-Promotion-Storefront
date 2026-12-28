@@ -1,39 +1,83 @@
 # Mendling: Brand and Promotion Storefront
 
-**Live link:** _add your GitHub Pages link_
-**Demo video:** _add your video link_
+**Innovation and Internship Assignment**
 
-## Brand
-- **Name:** Mendling
-- **Logo:** a stitched “M” on a yellow patch
-- **Slogan:** Don’t bin it. Mend it.
-- **Target customer:** students and first-jobbers aged 18–27 in Indian cities
-- **Idea:** affordable repair kits that help everyday things last longer
+| Name | Registration No. |
+|---|---|
+| Malik Umar Awan | F2024376083 |
+| Muhammad Abdullah | F2024376099 |
+| Madikh Younas | F2024376077 |
+| Khizar Rehman | F2024376070 |
+
+**Professor:** Prof. Ali Masood
+
+## Links
+- **Live site:** _add link_
+- **Demo video (2 minutes):** _add link_
+
+## About
+Mendling is an original brand selling affordable repair kits, so that everyday things last longer instead of being thrown away.
+
+| Brand element | Detail |
+|---|---|
+| Name | Mendling |
+| Logo | A stitched “M” on a yellow patch |
+| Slogan | Don’t bin it. Mend it. |
+| Target customer | Students and first-jobbers aged 18–27 in Indian cities |
+
+## Products
+| Product | Price |
+|---|---|
+| Sneaker Revival Kit | ₹349 |
+| Sneaker Revival Pro | ₹549 |
+| Denim Patch Kit | ₹299 |
+| Hostel Sewing Tin | ₹199 |
+| Cable Rescue Sleeves | ₹149 |
+| Gadget Cleaning Pen | ₹249 |
+| Rain Kit | ₹399 |
+| Spare Lace Trio | ₹129 |
 
 ## Features
-- Separate Store, Cart, Log in and Marketer pages (views in one HTML file)
-- 8 products, cross-selling suggestions, and an upsell (Sneaker kit to Pro)
-- 6-hour flash sale countdown, coupon `MEND10` (10% off)
-- Free-shipping progress bar (₹999, after coupon), loyalty points (earn 1 per ₹10, redeem 1 = ₹1)
-- Email sign-up with weekly tips opt-in, on a separate log in / sign up page with log out; points are saved per account
-- Marketer page: 4 personas, 6-tool ATL/BTL planner, market share calculator with chart, 3 partners
 
-## Tech
-HTML, CSS and JavaScript. No backend. Data is saved in the browser's localStorage.
+### Store
+- Eight products, with featured picks that follow the selected persona
+- Flash sale: 20% off the Sneaker Revival and Denim Patch kits, with a 6-hour countdown
+- Pop-up confirmation when a kit is added
 
-## Run
-Open `index.html` in a browser.
+### Cart
+- Cross-selling suggestions based on cart contents
+- Upsell from Sneaker Revival Kit to Sneaker Revival Pro
+- Coupon code `MEND10` for 10% off
+- Free-shipping progress bar (free from ₹999 after the coupon, otherwise ₹79)
+- Loyalty points: earn 1 per ₹10 of the order total, redeem 1 point as ₹1
 
-## Limits
-Orders and emails are simulated. Login is a browser-only demo, not real security. Partners, personas and sales figures are fictional.
-To restart the flash sale, clear the site data.
+### Log in and sign up
+- Create an account, log in and log out
+- Optional weekly repair-tip email sign-up
+- Loyalty points saved for each account
 
-## 2-minute demo script
-| Time | Show | Say |
-|---|---|---|
-| 0:00–0:15 | Header and hero | “Mendling sells repair kits to students and young workers.” |
-| 0:15–0:40 | Countdown, add Sneaker Kit, open Cart | “The sale creates urgency. The cart upsells Pro and suggests laces.” |
-| 0:40–1:00 | Add items, apply MEND10, sign up, place order, log out and log in | “The shipping bar raises order value and points reward repeat buying.” |
-| 1:00–1:25 | Marketer page: choose Meera, return to store | “Each persona changes the featured products.” |
-| 1:25–1:45 | Planner and calculator; edit a number | “Six tools are split into ATL and BTL. The chart updates live.” |
-| 1:45–2:00 | Partners, then phone view | “Partners share our audience without competing. It works on phones too.” |
+### Marketer page
+- Four customer personas (geographic, demographic, psychographic, behavioural) that change the featured products
+- Planner for six promotion tools, each marked above-the-line or below-the-line: advertising, sales promotion, personal selling, public relations, direct marketing and sponsorship
+- Market share calculator with a chart: brand sales ÷ total market sales × 100
+- Three non-competing cross-promotion partners: Loop Closet, Third Bell Café and PedalPool
+
+## Built with
+HTML, CSS and JavaScript, with no backend. Data is stored in the browser’s localStorage. The layout works on phones and laptops.
+
+## Project structure
+| File | Purpose |
+|---|---|
+| `index.html` | Page content for Store, Cart, Log in and Marketer views |
+| `style.css` | Design and responsive layout |
+| `script.js` | Store, account and marketer logic |
+
+## How to run
+1. Download or clone this repository.
+2. Open `index.html` in a modern browser.
+
+## Limitations
+- Orders and emails are simulated; no payment is taken.
+- Accounts exist only in the browser where they were created. This is a demo login, not secure authentication.
+- Personas, partners and sales figures are fictional.
+- The flash sale restarts only after the site data is cleared.
