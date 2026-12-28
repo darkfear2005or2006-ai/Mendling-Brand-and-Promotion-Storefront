@@ -8,6 +8,7 @@
 | Muhammad Abdullah | F2024376099 |
 | Madikh Younas | F2024376077 |
 | Khizar Rehman | F2024376070 |
+| Tanya Tanzeen khan | F2024376183 |
 
 **Professor:** Prof. Ali Masood
 
