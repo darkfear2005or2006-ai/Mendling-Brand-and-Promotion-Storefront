@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mendling: repair kits for things you love</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#store">
+    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="30" height="30" rx="8" fill="#ffc531" transform="rotate(-6 18 18)"/><path d="M9 25V12l9 9 9-9v13" fill="none" stroke="#1f2a5c" stroke-width="3" stroke-dasharray="5 2"/></svg>
+    Mendling
+  </a>
+  <nav><a href="#store">Store</a><a href="#market">Marketer</a><a href="#login" id="navAccount">Log in</a><a href="#cartBox">Cart (<span id="count">0</span>)</a></nav>
+</header>
+
+<main id="store">
+  <section class="hero">
+    <h1>Don’t bin it. Mend it.</h1>
+    <p>Pocket-sized repair kits for students and first-jobbers who want their favourite things to last.</p>
+    <a class="btn" href="#cartBox">View your cart</a>
+  </section>
+  <div class="sale">Flash sale: 20% off the Sneaker and Denim kits. <b id="timer"></b></div>
+  <h2>Picked for you</h2><p id="forWho"></p>
+  <div class="grid" id="featured"></div>
+  <h2>All kits</h2>
+  <div class="grid" id="products"></div>
+  <section class="box join">
+    <h2>Get repair tips and earn points</h2>
+    <a class="btn" href="#login">Create your account</a>
+  </section>
+</main>
+
+<main id="loginPage" hidden>
+  <div class="auth">
+    <aside>
+      <h1>Join the menders</h1>
+      <ul><li>Loyalty points saved to your account</li><li>A repair tip every week, if you want it</li><li>Flash sales and free shipping over Rs 999</li></ul>
+      <a class="btn" href="#store">Back to the store</a>
+    </aside>
+    <form class="box" id="account">
+    <h2 id="accTitle">Log in or sign up</h2>
+    <div id="fields">
+      <div class="row"><input type="email" id="email" required placeholder="you@example.com" aria-label="Email"><input type="password" id="password" required minlength="6" placeholder="Password (6+ characters)" aria-label="Password"></div>
+      <label><input type="checkbox" id="tips"> Email me one repair tip a week</label>
+      <div class="row"><button value="login">Log in</button><button value="signup">Sign up</button></div>
+    </div>
+    <button type="button" id="logout" hidden>Log out</button>
+    <p id="signMsg" aria-live="polite">Demo only: accounts stay in this browser. Don’t use a real password.</p>
+  </form>
+  </div>
+</main>
+
+<main id="cartPage" hidden>
+  <a class="btn" href="#store">Continue shopping</a>
+  <section class="box" id="cartBox">
+    <h2>Your cart</h2>
+    <div id="cart"></div>
+    <div id="upsell"></div>
+    <div id="cross"></div>
+    <p id="shipText"></p>
+    <progress id="shipBar" max="999" value="0"></progress>
+    <div class="row"><input id="coupon" placeholder="Coupon code (try MEND10)" aria-label="Coupon code"><button id="apply">Apply coupon</button></div>
+    <p id="couponMsg" aria-live="polite"></p>
+    <label><input type="checkbox" id="redeem"> Use my points (1 point = Rs 1). Balance: <b id="points">0</b></label>
+    <p id="totals"></p>
+    <button id="checkout">Place demo order</button>
+    <p id="orderMsg" aria-live="polite"></p>
+  </section>
+</main>
+
+<main id="market" hidden>
+  <h1>Marketer’s desk</h1>
+  <h2>Customer personas</h2>
+  <p>Choose one to change the store’s featured kits.</p>
+  <div class="grid" id="personas"></div>
+
+  <h2>Promotion planner</h2>
+  <p>Above-the-line (ATL) is mass media. Below-the-line (BTL) is targeted and easier to measure.</p>
+  <div id="planner"></div>
+  <p id="mix"></p>
+
+  <h2>Market share calculator</h2>
+  <p>Sample figures (Rs lakh), not real data. Share = brand sales ÷ total market sales × 100.</p>
+  <div id="shareInputs"></div>
+  <div id="chart" aria-live="polite"></div>
+
+  <h2>Cross-promotion partners</h2>
+  <p>Proposed partners (fictional). They reach our audience without selling repair kits.</p>
+  <div class="grid">
+    <article class="card"><h3>Loop Closet</h3><p>Thrift clothing store.</p><p>A free patch coupon with every pair of jeans; we feature their finds.</p></article>
+    <article class="card"><h3>Third Bell Café</h3><p>Campus café.</p><p>Monthly “Mend & Sip” evenings; kit buyers get a drink voucher.</p></article>
+    <article class="card"><h3>PedalPool</h3><p>Student cycle rental.</p><p>Riders get 10% off the Rain Kit; our parcels carry their ride pass.</p></article>
+  </div>
+</main>
+
+<div id="toast" role="status" hidden><span id="toastText"></span> <a href="#cartBox">View cart</a></div>
+<footer>Mendling is a student project. No real orders or payments.</footer>
+<script src="script.js"></script>
+</body>
+</html>
