@@ -13,7 +13,7 @@
 **Professor:** Prof. Ali Masood
 
 ## Links
-- **Live site:**
+- **Live site:** https://darkfear2005or2006-ai.github.io/Mendling-Brand-and-Promotion-Storefront/
 - **Repo Link:**
 - **Demo video (2 minutes):** _add link_
 
