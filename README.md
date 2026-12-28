@@ -14,7 +14,7 @@
 
 ## Links
 - **Live site:**
-- **Repo Link:** https://github.com/darkfear2005or2006-ai/Mendling-Brand-and-Promotion-Storefront
+- **Repo Link:**
 - **Demo video (2 minutes):** _add link_
 
 ## About
